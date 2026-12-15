@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: irupkg
+  description: 'Iru Packages (irupkg): Standalone tool for programmatic management of Iru Custom Apps'
+  annotations:
+    github.com/project-slug: kandji-inc/irupkg
+  tags:
+    - python
+spec:
+  type: tool
+  lifecycle: production
+  owner: group:default/gh-team-systems-eng
+  system: endpoint-tooling
